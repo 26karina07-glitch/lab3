@@ -11,5 +11,5 @@ while num != 0:
     elif num > max2:
         max2 = num
     num = int(input("Введіть число (0 - кінець вводу): "))
-else:
-    print("Друге за величиною число:", max2)
+print("Друге за величиною число:", max2)
+
